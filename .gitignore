@@ -1,0 +1,39 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Файлы окружения
+.env
+.env.*
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Конфигурации IDE и редакторов
+.vscode/
+.idea/
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
+
+# Файлы pytest и кэши
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Сборки и дистрибутивы
+build/
+dist/
+*.egg-info/
+
+# Файлы Jupyter (если используются)
+.ipynb_checkpoints/
+
+# Данные и временные файлы
+*.sqlite3
+*.db
+*.pid
